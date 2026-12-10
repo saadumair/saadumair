@@ -15,8 +15,6 @@ I take a product from a rough idea to something running in production: requireme
 
 👉 **Live demos and screenshots: [saadumair.github.io/portfolio](https://saadumair.github.io/portfolio/)**
 
-*The code for these products is private because they are commercial. Ask me for a walkthrough.*
-
 ---
 
 ### 🧰 What I work with
